@@ -1,1 +1,0 @@
-## Thanks for coming to bushbushsaur.github.io!
