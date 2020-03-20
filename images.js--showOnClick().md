@@ -1,4 +1,4 @@
-#images.js - `showOnClick()`
+# images.js - `showOnClick()`
 ## Overview
 This function shows an image when another element is clicked.
 ## Requires
