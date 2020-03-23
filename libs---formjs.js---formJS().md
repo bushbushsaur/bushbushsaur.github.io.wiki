@@ -1,4 +1,4 @@
-# formjs.js - `formJS()`
+# libs / formjs.js / `formJS()`
 ## Overview
 `formJS()` is a simple function that creates forms and quizzes with JavaScript.
 ## Requires
