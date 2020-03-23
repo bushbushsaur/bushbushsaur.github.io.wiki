@@ -1,4 +1,4 @@
-# formjs.js - `formJSPro()`
+# libs / formjs.js / `formJSPro()`
 ## Overview
 `formJSPro()` styles forms nicely and parses quizzes easily. It can be used for many things.
 ## Requires
